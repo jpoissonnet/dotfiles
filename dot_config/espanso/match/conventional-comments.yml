@@ -1,0 +1,33 @@
+# Conventional Comments snippets
+# Spec: https://conventionalcomments.org/
+# Format: <emoji> <label>: <subject>
+
+# yaml-language-server: $schema=https://raw.githubusercontent.com/espanso/espanso/dev/schemas/match.schema.json
+
+matches:
+  - trigger: ":praise"
+    replace: "👏 praise: "
+
+  - trigger: ":nitpick"
+    replace: "🤏 nitpick: "
+
+  - trigger: ":suggestion"
+    replace: "💡 suggestion: "
+
+  - trigger: ":issue"
+    replace: "🐛 issue: "
+
+  - trigger: ":todo"
+    replace: "✅ todo: "
+
+  - trigger: ":question"
+    replace: "❓ question: "
+
+  - trigger: ":thought"
+    replace: "☁️ thought: "
+
+  - trigger: ":chore"
+    replace: "🧹 chore: "
+
+  - trigger: ":note"
+    replace: "📌 note: "

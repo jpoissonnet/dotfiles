@@ -1,0 +1,10 @@
+// Caps Lock acts as Super+Ctrl+Alt+Shift (real modifiers), so it does not
+// share Mod3 with the Lafayette ISO_Level5_Latch dead key.
+partial modifier_keys
+xkb_symbols "caps" {
+    replace key <CAPS> {
+        type[Group1] = "ONE_LEVEL",
+        symbols[Group1] = [ VoidSymbol ],
+        actions[Group1] = [ SetMods(modifiers = Mod4+Control+Mod1+Shift) ]
+    };
+};

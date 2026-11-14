@@ -1,0 +1,17 @@
+input {
+    mouse {
+        accel-speed 0.0
+    }
+    touchpad {
+        tap
+        accel-speed 0.0
+        natural-scroll
+        dwt
+    }
+    keyboard {
+        xkb {
+            layout "custom"
+            variant "lafayette"
+        }
+    }
+}

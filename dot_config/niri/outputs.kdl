@@ -1,0 +1,6 @@
+output "eDP-1" {
+    mode "2560x1600@144.000"
+    scale 1.66796875
+    position x=3440 y=0
+}
+
