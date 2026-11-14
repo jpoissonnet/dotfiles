@@ -1,5 +1,5 @@
 export UV_NATIVE_TLS=1
-
+export PODMAN_COMPOSE_WARNING_LOGS=0
 # Node ships its own CA list and ignores the system trust store, so a
 # TLS-inspecting proxy (corp SSE) breaks `fetch` while curl and the package
 # manager keep working — corepack fails with "self-signed certificate in
@@ -13,3 +13,5 @@ fi
 (( $+commands[zoxide] )) && eval "$(zoxide init zsh --cmd cd)"
 
 [[ -x "$HOME/.local/bin/terraform" ]] && complete -o nospace -C "$HOME/.local/bin/terraform" terraform
+
+

@@ -9,6 +9,17 @@ vim.opt.rtp:prepend(vim.env.LAZY or lazypath)
 require("lazy").setup({
   spec = {
     { "LazyVim/LazyVim", import = "lazyvim.plugins", opts = { colorscheme = "github_dark" } },
+    {
+      "mei28/slidev.nvim",
+      config = function()
+        require("slidev").setup({
+          -- Optional configuration (default values)
+          port = 3030,
+          auto_open_browser = true,
+          debug = false,
+        })
+      end,
+    },
     { "projekt0n/github-nvim-theme", name = "github-theme" },
     { import = "lazyvim.plugins.extras.ui.mini-animate" },
     { import = "plugins" },
