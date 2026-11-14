@@ -16,3 +16,12 @@ app/**
 {{ if not .work }}
 .chezmoiscripts/90-work.sh
 {{ end }}
+{{ if ne .chezmoi.os "linux" }}
+.config/niri
+.config/xkb
+.config/opencode
+.gnupg
+{{ end }}
+{{ if not (stat (joinPath .chezmoi.homeDir ".config/chezmoi/key.txt")) }}
+.ssh/id_ed25519
+{{ end }}

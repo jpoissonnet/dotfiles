@@ -1,5 +1,11 @@
 {{- $work := promptBoolOnce . "work" "Is this a work machine" -}}
 
+encryption = "age"
+
+[age]
+  identity = "{{ .chezmoi.homeDir }}/.config/chezmoi/key.txt"
+  recipient = "age1m0g3s49y9nw0wz5x7g8x7lsd4a7w6e66f7yx8c6lc6e2efm7gc7qmvckr8"
+
 [edit]
   command = "nvim"
 
