@@ -4,6 +4,8 @@ binds {
     Mod+S { spawn-sh "noctalia msg panel-toggle control-center"; }
     Mod+Shift+Comma { spawn-sh "noctalia msg settings-toggle"; }
 
+    Mod+Shift+Tab hotkey-overlay-title="Move to Next Monitor" { move-column-to-monitor-next ; }
+
     // Audio & Brightness
     XF86AudioRaiseVolume { spawn-sh "noctalia msg volume-up"; }
     XF86AudioLowerVolume { spawn-sh "noctalia msg volume-down"; }
@@ -12,8 +14,13 @@ binds {
     XF86MonBrightnessDown { spawn-sh "noctalia msg brightness-down"; }
     
     // Screenshot
+    Alt+Shift+4 { spawn-sh "grim -g \"$(slurp)\" - | satty -f -"; }
+
     Mod+X { spawn-sh "noctalia msg panel-toggle session"; }
 
+    // clipboard
+    Mod+V { spawn-sh "noctalia msg panel-toggle clipboard"; }
+    Mod+Shift+V { spawn-sh "cliphist list | sed -n '2p' | cliphist decode | wtype -"; }
 
     // lock
     Mod+Alt+L { spawn-sh "noctalia msg session lock"; } 
@@ -108,7 +115,6 @@ binds {
     Mod+Shift+Right { move-column-right; }
     Mod+Shift+T { toggle-window-floating; }
     Mod+Shift+Up { move-window-up; }
-    Mod+Shift+V { switch-focus-between-floating-and-tiling; }
     Mod+Shift+WheelScrollDown { focus-column-right; }
     Mod+Shift+WheelScrollUp { focus-column-left; }
     Mod+Up { focus-window-up; }

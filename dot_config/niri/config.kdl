@@ -155,7 +155,10 @@ overview {
 }
 
 // start noctalia
+
 spawn-at-startup "noctalia"
+spawn-at-startup "wl-paste --watch cliphist store"
+spawn-at-startup "dotoold &"
 
 // Add lines like this to spawn processes at startup.
 // Note that running niri as a session supports xdg-desktop-autostart,
@@ -277,3 +280,10 @@ include optional=true "colors.kdl"
 include optional=true "input.kdl"
 include optional=true "layout.kdl"
 include optional=true "outputs.kdl"
+
+// include "binds.kdl"
+// include "dms/binds.kdl"
+// include optional=true "dms/colors.kdl"
+// include optional=true "dms/input.kdl"
+// include optional=true "dms/layout.kdl"
+// include optional=true "dms/outputs.kdl"
