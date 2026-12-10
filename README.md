@@ -64,11 +64,6 @@ private remote.
 Never `chezmoi apply --source` that clone by hand. It shares this source's
 config on purpose and expects to run as the second half of one apply.
 
-## What this repo owns
-
-zsh under `$ZDOTDIR`, antidote, p10k, nvim/LazyVim, kitty, git and delta, Cursor
-user settings, the package lists, and aerospace on macOS only.
-
 ## Checking state
 
 ```bash
