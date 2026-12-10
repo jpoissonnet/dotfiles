@@ -1,7 +1,7 @@
 {{- if eq .chezmoi.os "darwin" }}
 map cmd+backspace send_text all 
 
-include current-theme.conf
+include themes/cyberdream.conf
 
 font_family      JetBrainsMono Nerd Font Mono
 bold_font        JetBrainsMono Nerd Font Mono Extra Bold
@@ -47,7 +47,15 @@ tab_bar_align left
 shell_integration enabled
 shell herdr
 
-# Dank color generation
-include dank-tabs.conf
-include dank-theme.conf
+include themes/cyberdream.conf
+
+# Tabs
+tab_bar_edge          top
+tab_powerline_style   slanted
+tab_bar_min_tabs      2
+tab_bar_margin_height 2.5 1.5
+active_tab_font_style bold
+tab_activity_symbol   " ● "
+tab_title_template        "{fmt.fg.red}{bell_symbol}{activity_symbol}{fmt.fg.tab}{title[:30]}{title[30:] and '…'} [{index}]"
+active_tab_title_template "{fmt.fg.red}{bell_symbol}{activity_symbol}{fmt.fg.tab}{title[:30]}{title[30:] and '…'} [{index}]"
 {{- end }}
