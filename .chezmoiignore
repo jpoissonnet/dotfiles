@@ -18,6 +18,7 @@ app/**
 {{ end }}
 {{ if ne .chezmoi.os "linux" }}
 .config/niri
+.config/hypr
 .config/xkb
 .config/opencode
 .gnupg
