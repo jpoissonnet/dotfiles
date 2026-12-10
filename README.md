@@ -29,8 +29,8 @@ asks once per machine and caches the answers in
 `~/.config/chezmoi/chezmoi.toml`, which is never committed.
 
 `apply` installs packages with pacman or brew, then fills the gaps those cannot:
-deno and bun on Arch, where there is no aarch64 package, plus a Rust toolchain,
-a Node version via fnm, and pnpm via corepack. Re-run it any time.
+a Rust toolchain, a Node version via fnm, and pnpm via corepack. Re-run it any
+time.
 
 To change the work answer later, edit `work` in
 `~/.config/chezmoi/chezmoi.toml`. Re-running `init` will not change it, because

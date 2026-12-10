@@ -67,8 +67,8 @@ absent, so re-running `chezmoi init` will not change your answer. Edit
 
 pacman and brew both ship rustup, uv, fnm, stylua and the CLI tools, so they are
 package names now. What used to be a 75 line curl bootstrap is two small
-scripts. One installs deno and bun on Arch, which have no aarch64 package. The
-other does the state no package carries: a Rust toolchain, a Node version, pnpm.
+scripts. One installs the packages. The other does the state no package carries:
+a Rust toolchain, a Node version, pnpm.
 
 Every curl installer needed its own `export PATH`, and each of those got
 mirrored into a `conf.d` file. That mirroring is where the file sprawl came from
