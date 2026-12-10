@@ -1,14 +1,8 @@
 -- Hyprland configuration (Lua) — https://wiki.hypr.land/Configuring/Start/
 
-local shell_var = os.getenv("CUSTOM_CONFIG") or "foo"
-
 -- DMS_STARTUP_BEGIN
 hl.on("hyprland.start", function()
-	if shell_var == "pouet" then
-		hl.exec_cmd("dms run")
-	else
-		hl.exec_cmd("dms run")
-	end
+	hl.exec_cmd("dms run")
 	hl.exec_cmd("dbus-update-activation-environment --systemd --all")
 end)
 -- DMS_STARTUP_END
@@ -38,26 +32,12 @@ hl.config({
 })
 
 hl.window_rule({ match = { class = "^(org\\.gnome\\.)" }, rounding = 12 })
-hl.window_rule({
-	match = { class = "^(org\\.wezfurlong\\.wezterm|gnome-control-center|pavucontrol|nm-connection-editor)$" },
-	tile = true,
-})
-hl.window_rule({
-	match = {
-		class = "^(org\\.gnome\\.Calculator|gnome-calculator|galculator|blueman-manager|org\\.gnome\\.Nautilus|xdg-desktop-portal|zoom)$",
-	},
-	float = true,
-})
+hl.window_rule({ match = { class = "^(pavucontrol)$" }, tile = true })
+hl.window_rule({ match = { class = "^(blueman-manager|xdg-desktop-portal)$" }, float = true })
 hl.window_rule({ match = { class = "^(firefox)$", title = "^(Picture-in-Picture)$" }, float = true })
-hl.window_rule({
-	match = { class = "^(steam)$", title = "^(notificationtoasts)" },
-	no_initial_focus = true,
-	pin = true,
-})
 
 hl.layer_rule({ match = { namespace = "^(quickshell)$" }, no_anim = true })
 hl.layer_rule({ match = { namespace = "^dms:.*" }, no_anim = true })
 
--- BEGIN hyprfuego
--- dofile("/home/jpi/.config/hypr/hyprfuego.lua")
--- END hyprfuego
+-- Hyprfuego (disabled). Uncomment to enable; delete these lines and hyprfuego.lua to drop it.
+-- pcall(dofile, os.getenv("HOME") .. "/.config/hypr/hyprfuego.lua")
