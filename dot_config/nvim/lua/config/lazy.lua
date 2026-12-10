@@ -9,9 +9,9 @@ vim.opt.rtp:prepend(vim.env.LAZY or lazypath)
 require("lazy").setup({
   spec = {
     -- add LazyVim and import its plugins
-    { "LazyVim/LazyVim", import = "lazyvim.plugins", opts = { colorscheme = "github_dark" } },
+    { "LazyVim/LazyVim", import = "lazyvim.plugins", opts = { colorscheme = "cyberdream" } },
     { "mei28/slidev.nvim", opts = {} },
-    { "projekt0n/github-nvim-theme", name = "github-theme" },
+    { "scottmckendry/cyberdream.nvim", opts = { variant = "default" } },
     { import = "plugins" },
   },
   defaults = {
