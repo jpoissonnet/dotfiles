@@ -26,10 +26,18 @@
     line-numbers = true
 
 [merge]
-    conflictstyle = diff3
+    conflictstyle = zdiff3
+
+[rebase]
+    autoSquash = true
+    autoStash = true
 
 [diff]
     colorMoved = default
+    algorithm = histogram
+
+[branch]
+    sort = -committerdate
 
 [pull]
     rebase = true
