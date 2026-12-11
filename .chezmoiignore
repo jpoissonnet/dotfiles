@@ -15,6 +15,8 @@ app/**
 {{ end }}
 {{ if not .work }}
 .chezmoiscripts/90-work.sh
+{{ else }}
+.config/opencode/opencode.jsonc
 {{ end }}
 {{ if ne .chezmoi.os "linux" }}
 .config/niri
