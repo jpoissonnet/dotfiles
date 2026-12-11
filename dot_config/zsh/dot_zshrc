@@ -15,7 +15,7 @@ export PATH=$HOME/.local/bin:$PATH
 
 export ZPWR_EXPAND_TO_HISTORY=true
 export ZPWR_EXPAND_PRE_EXEC_NATIVE=true
-export ZPWR_EXPAND_BLACKLIST=(grep k)
+export ZPWR_EXPAND_BLACKLIST=(grep k ls ll la)
 
 source $ZDOTDIR/.antidote/antidote.zsh
 antidote load $ZDOTDIR/.zsh_plugins.txt
