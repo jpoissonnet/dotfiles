@@ -1,20 +1,28 @@
-# Starship trial config. Plain ANSI colours, so it follows the terminal theme.
+"$schema" = 'https://starship.rs/config-schema.json'
+
+# Starship prompt config. Plain ANSI colours, so it follows the terminal theme.
 add_newline = false
 command_timeout = 300
 
 format = "$directory$git_branch$git_status$nodejs$cmd_duration$character"
 
 [directory]
-truncation_length = 3
-truncate_to_repo = true
+truncation_length = 0
+truncate_to_repo = false
+
+[git_branch]
+symbol = ""
+format = "[$symbol$branch(:$remote_branch)]($style) "
 
 [git_status]
 # Slow in big repos; keep the default branch indicator only if it hurts.
 disabled = false
 
 [nodejs]
-format = "[ $version]($style) "
+format = "[$version]($style) "
+version_format = "${raw}"
 detect_files = ["package.json", ".node-version", ".nvmrc"]
 
 [cmd_duration]
 min_time = 2000
+format = "[$duration]($style) "
