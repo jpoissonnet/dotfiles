@@ -1,0 +1,20 @@
+# Starship trial config. Plain ANSI colours, so it follows the terminal theme.
+add_newline = false
+command_timeout = 300
+
+format = "$directory$git_branch$git_status$nodejs$cmd_duration$character"
+
+[directory]
+truncation_length = 3
+truncate_to_repo = true
+
+[git_status]
+# Slow in big repos; keep the default branch indicator only if it hurts.
+disabled = false
+
+[nodejs]
+format = "[ $version]($style) "
+detect_files = ["package.json", ".node-version", ".nvmrc"]
+
+[cmd_duration]
+min_time = 2000
