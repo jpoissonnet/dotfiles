@@ -23,7 +23,6 @@ app/**
 .config/hypr
 .config/xkb
 .config/opencode
-.gnupg
 {{ end }}
 {{ if not (stat (joinPath .chezmoi.homeDir ".config/chezmoi/key.txt")) }}
 .ssh/id_ed25519
