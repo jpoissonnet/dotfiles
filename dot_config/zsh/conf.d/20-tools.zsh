@@ -9,6 +9,11 @@ if [[ -z ${NODE_EXTRA_CA_CERTS:-} && -r /etc/ssl/certs/ca-certificates.crt ]]; t
   export NODE_EXTRA_CA_CERTS=/etc/ssl/certs/ca-certificates.crt
 fi
 
+# fzf: Ctrl-T (file picker), Alt-C (cd picker). Ctrl-R stays with atuin.
+if (( $+commands[fzf] )); then
+  export FZF_DEFAULT_COMMAND="fd --type f --hidden --exclude .git"
+  FZF_CTRL_R_COMMAND= source <(fzf --zsh)
+fi
 (( $+commands[atuin] )) && eval "$(atuin init zsh --disable-up-arrow)"
 (( $+commands[zoxide] )) && eval "$(zoxide init zsh --cmd cd)"
 
