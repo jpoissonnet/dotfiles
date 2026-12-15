@@ -4,3 +4,6 @@
 
 -- terraform-ls floods the log when it attaches inside node_modules
 vim.lsp.log.set_level("off")
+
+-- LazyVim turns relative line numbers on; keep absolute numbers only.
+vim.opt.relativenumber = false
