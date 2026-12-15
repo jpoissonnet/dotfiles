@@ -1,6 +1,7 @@
 # cyberdream theme: https://github.com/scottmckendry/cyberdream.nvim/tree/main/extras/lazygit
 gui:
     border: rounded
+    nerdFontsVersion: "3"
     theme:
         activeBorderColor:
             - "#5ef1ff"
