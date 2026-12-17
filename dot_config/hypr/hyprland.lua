@@ -37,6 +37,3 @@ hl.window_rule({ match = { class = "^(firefox)$", title = "^(Picture-in-Picture)
 
 hl.layer_rule({ match = { namespace = "^(quickshell)$" }, no_anim = true })
 hl.layer_rule({ match = { namespace = "^dms:.*" }, no_anim = true })
-
--- Hyprfuego (disabled). Uncomment to enable; delete these lines and hyprfuego.lua to drop it.
--- pcall(dofile, os.getenv("HOME") .. "/.config/hypr/hyprfuego.lua")
