@@ -4,7 +4,7 @@
 add_newline = false
 command_timeout = 300
 
-format = "$directory$git_branch$git_status$nodejs$cmd_duration$character"
+format = "$directory$git_branch$git_status$nodejs$cmd_duration$status$character"
 
 [directory]
 truncation_length = 0
@@ -26,3 +26,7 @@ detect_files = ["package.json", ".node-version", ".nvmrc"]
 [cmd_duration]
 min_time = 2000
 format = "[$duration]($style) "
+
+[status]
+disabled = false
+format = "[$status]($style) "
